@@ -1,0 +1,21 @@
+﻿Analyzing test2...                                              
+
+   info - The private field _wasteCategory could be 'final' - lib\features\requests\create_request_screen.dart:25:10 - prefer_final_fields
+warning - The value of the field '_wasteCategory' isn't used - lib\features\requests\create_request_screen.dart:25:10 - unused_field
+warning - The value of the field '_categories' isn't used - lib\features\requests\create_request_screen.dart:28:22 - unused_field
+warning - The operand can't be 'null', so the condition is always 'false' - lib\features\requests\create_request_screen.dart:119:15 - unnecessary_null_comparison
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\requests\create_request_screen.dart:335:25 - deprecated_member_use
+   info - Statements in an if should be enclosed in a block - lib\features\requests\create_request_screen.dart:351:29 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\requests\create_request_screen.dart:355:29 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\requests\create_request_screen.dart:359:29 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\requests\create_request_screen.dart:363:29 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\requests\create_request_screen.dart:367:29 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\requests\create_request_screen.dart:371:29 - curly_braces_in_flow_control_structures
+
+flutter : 11 issues found. (ran in 5.3s)
+At line:1 char:1
++ flutter analyze --no-pub > analysis_utf8.txt 2>&1 ; Get-Content analy ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (11 issues found. (ran in 5.3s):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
